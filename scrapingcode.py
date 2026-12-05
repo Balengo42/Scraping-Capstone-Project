@@ -30,11 +30,11 @@ for cities in all_cities:
 
         temp_locator= cities.find_element(By.CSS_SELECTOR, 'td[class="tad-weather-table__temperature-cell"]' )
         temp = temp_locator.text
-        dict1["Temperature"]= temp
+        dict1["Temperature (℉)"]= temp
 
         wind_locator = cities.find_element(By.CSS_SELECTOR, 'div[class="tad-weather-table__wind-cell-inner"]')
         wind = wind_locator.text
-        dict1["Wind Speed"]= wind
+        dict1["Wind Speed (mph)"]= wind
 
         wind_direction_locator= cities.find_element(By.CSS_SELECTOR, 'td[class="tad-weather-table__wind-cell"]')
         wind_direction= wind_direction_locator.find_element(By.CSS_SELECTOR, 'svg title')
@@ -52,10 +52,21 @@ for cities in all_cities:
         dict1["Time"]= None
         dict1["Wind Direction"]= None
         dict1["Condtition"]= None
-        dict1["Temperature"]= None
-        dict1["Wind Speed"]= None
+        dict1["Temperature (℉)"]= None
+        dict1["Wind Speed (mph)"]= None
 
 dataframe= pd.DataFrame(results)
 dataframe.to_csv('raw_weather.csv', index= False)
 
+# Cleaning dataframe 
+dataframe.info()
 
+new_dataframe= dataframe
+new_dataframe["Temperature (℉)"]= new_dataframe['Temperature (℉)'].str.replace(" °F","",regex=False)
+new_dataframe["Wind Speed (mph)"]= new_dataframe['Wind Speed (mph)'].str.replace(" mph","",regex=False)
+new_dataframe["Temperature (℉)"] = pd.to_numeric(new_dataframe["Temperature (℉)"], errors="coerce")
+new_dataframe["Wind Speed (mph)"] = pd.to_numeric(new_dataframe["Wind Speed (mph)"], errors="coerce")
+new_dataframe["Wind Direction"]= new_dataframe['Wind Direction'].str.replace("From ","",regex=False)
+new_dataframe = new_dataframe.dropna(subset=["City"])
+
+new_dataframe.to_csv('clean_weather.csv', index=False)
