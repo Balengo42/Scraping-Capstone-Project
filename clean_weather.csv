@@ -1,0 +1,114 @@
+City,Country,Condtition,Temperature (℉),Wind Speed (mph),Wind Direction,Time
+Adak,USA,Light rain. Fog,39,35,Southeast,Fri 7:51 pm
+Aguascalientes,Mexico,Clear. Cool,57,5,South-southeast,Fri 11:51 pm
+Albuquerque,USA,Passing clouds. Quite cool,43,7,South-southeast,Fri 10:51 pm
+Alert,Canada,Cold,12,34,West,Sat 12:51 am
+Augusta,USA,Clear. Chilly,35,5,North,Sat 12:51 am
+Austin,USA,Mostly cloudy. Mild,73,6,North,Fri 11:51 pm
+Baker Lake,Canada,Passing clouds. Extremely cold,-17,4,South,Fri 11:51 pm
+Basse-Terre (Guadeloupe),Guadeloupe,Mild,75,1,East-northeast,Sat 1:51 am
+Basseterre (St. Kitts),Saint Kitts and Nevis,Passing clouds. Warm,82,29,East,Sat 1:51 am
+Belmopan,Belize,Passing clouds. Warm,83,7,East-southeast,Fri 11:51 pm
+Billings,USA,Mostly cloudy. Chilly,27,5,Northeast,Fri 10:51 pm
+Bismarck,USA,Clear. Chilly,29,7,North-northeast,Fri 11:51 pm
+Blanc-Sablon,Canada,Clear. Cold,21,22,North,Sat 1:51 am
+Boise,USA,Clear. Chilly,37,21,West-northwest,Fri 10:51 pm
+Boston,USA,Passing clouds. Cool,47,8,Southeast,Sat 12:51 am
+Bridgetown,Barbados,Scattered showers. Passing clouds,81,20,East,Sat 1:51 am
+Calgary,Canada,Passing clouds. Cold,25,7,South-southwest,Fri 11:51 pm
+Cancún,Mexico,Passing clouds. Warm,82,8,East-southeast,Sat 12:51 am
+Castries,Saint Lucia,Passing clouds. Warm,81,20,East,Sat 1:51 am
+Charleston,USA,Fog. Cool,61,7,Southwest,Sat 12:51 am
+Cheyenne,USA,Mostly cloudy. Chilly,35,9,East-southeast,Fri 10:51 pm
+Chibougamau,Canada,Passing clouds. Chilly,27,10,Southeast,Sat 12:51 am
+Chicago,USA,Overcast. Cool,56,9,Southwest,Fri 11:51 pm
+Columbus,USA,Fog. Cool,59,5,South-southwest,Sat 12:51 am
+Coral Harbour,Canada,Passing clouds. Extremely cold,-17,13,West-northwest,Sat 12:51 am
+Dallas,USA,Passing clouds. Mild,66,5,South-southeast,Fri 11:51 pm
+Denver,USA,Passing clouds. Chilly,33,7,South,Fri 10:51 pm
+Des Moines,USA,Low clouds. Cool,48,8,West-northwest,Fri 11:51 pm
+Detroit,USA,Mostly cloudy. Cool,55,10,Southwest,Sat 12:51 am
+Dover,USA,Drizzle. Fog,55,6,South,Sat 12:51 am
+Edmonton,Canada,Passing clouds. Cold,16,6,South,Fri 11:51 pm
+Eureka,Canada,Snow flurries. Passing clouds,-13,10,North-northeast,Sat 12:51 am
+Fort-de-France,Martinique,Passing clouds. Warm,79,12,East,Sat 1:51 am
+George Town,Cayman Islands,Clear. Warm,82,12,East-northeast,Sat 12:51 am
+Grise Fiord,Canada,Cold,11,22,South-southeast,Sat 12:51 am
+Guatemala City,Guatemala,Passing clouds. Mild,66,14,North-northeast,Fri 11:51 pm
+Hagåtña,Guam,Overcast. Warm,82,43,East-northeast,Sat 3:51 pm
+Halifax,Canada,Passing clouds. Chilly,27,7,West,Sat 1:51 am
+Happy Valley-Goose Bay,Canada,Passing clouds. Frigid,5,5,West,Sat 1:51 am
+Hartford,USA,Light rain. Mostly cloudy,52,6,South-southeast,Sat 12:51 am
+Havana,Cuba,Passing clouds. Warm,77,5,East,Sat 1:51 am
+Hermosillo,Mexico,Passing clouds. Mild,64,5,East-southeast,Fri 10:51 pm
+Honolulu,USA,Light rain. Mostly cloudy,75,10,North-northeast,Fri 7:51 pm
+Houston,USA,Fog. Mild,75,10,South,Fri 11:51 pm
+Indianapolis,USA,Overcast. Cool,55,9,South-southwest,Sat 12:51 am
+Jackson,USA,Fog. Mild,66,3,South-southeast,Fri 11:51 pm
+Juneau,USA,Overcast. Chilly,40,8,East,Fri 8:51 pm
+Kingston,Jamaica,Warm,81,7,West-northwest,Sat 12:51 am
+Kingstown,Saint Vincent and Grenadines,Passing clouds. Warm,81,20,East,Sat 1:51 am
+Kuujjuaq,Canada,Light snow. Mostly cloudy,21,18,South,Sat 12:51 am
+Las Vegas,USA,Passing clouds. Cool,52,22,West,Fri 9:51 pm
+Los Angeles,USA,Clear. Refreshingly cool,59,8,North,Fri 9:51 pm
+Louisville,USA,Passing clouds. Mild,65,8,South-southwest,Sat 12:51 am
+Madison,USA,Light rain. Fog,54,3,North,Fri 11:51 pm
+Managua,Nicaragua,Passing clouds. Warm,81,5,East-southeast,Fri 11:51 pm
+Mary's Harbour,Canada,Clear. Cold,19,13,Northwest,Sat 2:21 am
+Mexicali,Mexico,Clear. Refreshingly cool,58,10,West,Fri 9:51 pm
+Mexico City,Mexico,Clear. Cool,57,8,Southwest,Fri 11:51 pm
+Miami,USA,Passing clouds. Warm,79,13,East,Sat 12:51 am
+Midland,USA,Clear. Cool,57,3,South-southwest,Fri 11:51 pm
+Milwaukee,USA,Drizzle. Mostly cloudy,54,5,Southwest,Fri 11:51 pm
+Minneapolis,USA,Low clouds. Quite cool,42,20,North,Fri 11:51 pm
+Montgomery,USA,Low clouds. Mild,72,6,South,Fri 11:51 pm
+Montpelier,USA,Overcast. Quite cool,41,17,South-southeast,Sat 12:51 am
+Montréal,Canada,Light rain. Overcast,36,10,Northeast,Sat 12:51 am
+Nashville,USA,Clear. Mild,65,12,South-southwest,Fri 11:51 pm
+Nassau,Bahamas,Passing clouds. Warm,79,6,East,Sat 12:51 am
+New Orleans,USA,Fog. Mild,72,8,South,Fri 11:51 pm
+Newark,USA,Rain. Fog,54,5,South,Sat 12:51 am
+Oklahoma City,USA,Passing clouds. Cool,52,6,East-southeast,Fri 11:51 pm
+Orlando,USA,Passing clouds. Mild,75,5,South-southeast,Sat 12:51 am
+Ottawa,Canada,Light rain. Overcast,34,10,East,Sat 12:51 am
+Panama,Panama,Mostly cloudy. Warm,81,5,North-northwest,Sat 12:51 am
+Philadelphia,USA,Light rain. Fog,53,6,South,Sat 12:51 am
+Phoenix,USA,Passing clouds. Refreshingly cool,62,8,West-northwest,Fri 10:51 pm
+Pond Inlet,Canada,Sunny. Extremely cold,-13,2,North,Sat 12:51 am
+Port-au-Prince,Haiti,Passing clouds. Warm,81,11,Southeast,Sat 12:51 am
+Providence,USA,Overcast. Cool,48,5,East-southeast,Sat 12:51 am
+Québec,Canada,Overcast. Chilly,34,20,East-northeast,Sat 12:51 am
+Raleigh,USA,Fog. Mild,63,5,South,Sat 12:51 am
+Rapid City,USA,Light rain. Mostly cloudy,40,12,North,Fri 10:51 pm
+Regina,Canada,Passing clouds. Cold,23,6,East-southeast,Fri 11:51 pm
+Resolute Bay,Canada,Snow flurries. Mostly cloudy,-6,13,East-southeast,Fri 11:51 pm
+Richmond,USA,Fog. Cool,60,7,South,Sat 12:51 am
+Roseau,Dominica,Passing clouds. Mild,75,18,East-southeast,Sat 1:51 am
+Sacramento,USA,Clear. Cool,46,5,North-northwest,Fri 9:51 pm
+Saint George's,Grenada,Sprinkles. Passing clouds,77,14,East,Sat 1:51 am
+Saint John's (Antigua),Antigua and Barbuda,Passing clouds. Warm,81,14,East,Sat 1:51 am
+Saint Paul,USA,Overcast. Quite cool,42,6,North-northwest,Fri 11:51 pm
+Salem,USA,Overcast. Cool,45,5,South,Fri 9:51 pm
+Salt Lake City,USA,Passing clouds. Chilly,38,10,South,Fri 10:51 pm
+San Diego,USA,Passing clouds. Mild,63,16,West-northwest,Fri 9:51 pm
+San Francisco,USA,Clear. Cool,50,6,South-southwest,Fri 9:51 pm
+San Jose (Costa Rica),Costa Rica,Passing clouds. Mild,73,16,East-southeast,Fri 11:51 pm
+San Jose (US-CA),USA,Clear. Cool,49,7,West,Fri 9:51 pm
+San Salvador,El Salvador,Clear. Warm,79,1,North,Fri 11:51 pm
+Santo Domingo,Dominican Republic,Passing clouds. Warm,78,4,North,Sat 1:51 am
+Seattle,USA,Mostly cloudy. Cool,48,3,East-southeast,Fri 9:51 pm
+Sioux Falls,USA,Fog. Quite cool,41,7,East-northeast,Fri 11:51 pm
+St. John's (Newfoundland),Canada,Light snow. Overcast,32,31,North,Sat 2:21 am
+St. Louis,USA,Clear. Cool,55,6,West,Fri 11:51 pm
+Tegucigalpa,Honduras,Passing clouds. Mild,68,5,Southwest,Fri 11:51 pm
+Tijuana,Mexico,Passing clouds. Cool,57,6,Southeast,Fri 9:51 pm
+Topeka,USA,Overcast. Cool,52,7,West-southwest,Fri 11:51 pm
+Toronto,Canada,Fog. Cool,50,5,South,Sat 12:51 am
+Unalaska,USA,Passing clouds. Chilly,37,10,Southeast,Fri 8:51 pm
+Vancouver,Canada,Mostly cloudy. Quite cool,45,8,East,Fri 10:52 pm
+Veracruz,Mexico,Fog. Mild,73,3,West,Fri 11:52 pm
+Wake Island,US Minor Outlying Islands,Sunny. Warm,83,15,East-northeast,Sat 5:52 pm
+Washington DC,USA,Light rain. Fog,56,8,South-southwest,Sat 12:52 am
+Whitehorse,Canada,Passing clouds. Chilly,28,10,South-southeast,Fri 10:52 pm
+Winnipeg,Canada,Chilly,32,5,North-northeast,Sat 12:52 am
+Yellowknife,Canada,Passing clouds. Cold,14,2,East-northeast,Fri 11:52 pm
