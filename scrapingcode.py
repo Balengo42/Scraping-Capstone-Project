@@ -56,4 +56,6 @@ for cities in all_cities:
         dict1["Wind Speed"]= None
 
 dataframe= pd.DataFrame(results)
-dataframe.to_csv('North America Tempatures and Weather', index= False)
+dataframe.to_csv('raw_weather.csv', index= False)
+
+
