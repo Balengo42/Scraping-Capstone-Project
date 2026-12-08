@@ -70,3 +70,8 @@ new_dataframe["Wind Direction"]= new_dataframe['Wind Direction'].str.replace("Fr
 new_dataframe = new_dataframe.dropna(subset=["City"])
 
 new_dataframe.to_csv('clean_weather.csv', index=False)
+
+import sqlite3
+
+with sqlite3.connect("weather.db") as conn:
+    new_dataframe.to_sql("clean_weather", conn, if_exists="replace", index=False)
