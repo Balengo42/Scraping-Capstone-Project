@@ -34,7 +34,7 @@ files = {
     "temperature_comparison": "temperature_comparison.csv",}
 
 with sqlite3.connect("weather.db") as conn:
-    for table, file in files.items():
+    for table, file in files.items(): 
         pd.read_csv(file).to_sql(table, conn, if_exists="replace", index=False)
 
     query = """
