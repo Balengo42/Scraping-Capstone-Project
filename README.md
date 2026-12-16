@@ -22,4 +22,6 @@ with pandas.
 - Dropped rows with no city name
 
 ## Dashboard
+![Dashboard screenshot](dashboard.png)
+
 streamlit_app.py reads weather.db and shows three Plotly charts: average temperature by country, wind speed vs. temperature, and how many cities are far from the average. The sidebar filters by country, above or below the average, and minimum temperature.
