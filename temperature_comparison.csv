@@ -1,0 +1,114 @@
+City,Country,Temperature (℉),Difference From Average,Above or Below,Far From Average
+Adak,USA,39,-12.2,Below,No
+Aguascalientes,Mexico,57,5.8,Above,No
+Albuquerque,USA,43,-8.2,Below,No
+Alert,Canada,12,-39.2,Below,Far below
+Augusta,USA,35,-16.2,Below,No
+Austin,USA,73,21.8,Above,No
+Baker Lake,Canada,-17,-68.2,Below,Far below
+Basse-Terre (Guadeloupe),Guadeloupe,75,23.8,Above,No
+Basseterre (St. Kitts),Saint Kitts and Nevis,82,30.8,Above,Far above
+Belmopan,Belize,83,31.8,Above,Far above
+Billings,USA,27,-24.2,Below,Far below
+Bismarck,USA,29,-22.2,Below,Far below
+Blanc-Sablon,Canada,21,-30.2,Below,Far below
+Boise,USA,37,-14.2,Below,No
+Boston,USA,47,-4.2,Below,No
+Bridgetown,Barbados,81,29.8,Above,Far above
+Calgary,Canada,25,-26.2,Below,Far below
+Cancún,Mexico,82,30.8,Above,Far above
+Castries,Saint Lucia,81,29.8,Above,Far above
+Charleston,USA,61,9.8,Above,No
+Cheyenne,USA,35,-16.2,Below,No
+Chibougamau,Canada,27,-24.2,Below,Far below
+Chicago,USA,56,4.8,Above,No
+Columbus,USA,59,7.8,Above,No
+Coral Harbour,Canada,-17,-68.2,Below,Far below
+Dallas,USA,66,14.8,Above,No
+Denver,USA,33,-18.2,Below,Far below
+Des Moines,USA,48,-3.2,Below,No
+Detroit,USA,55,3.8,Above,No
+Dover,USA,55,3.8,Above,No
+Edmonton,Canada,16,-35.2,Below,Far below
+Eureka,Canada,-13,-64.2,Below,Far below
+Fort-de-France,Martinique,79,27.8,Above,Far above
+George Town,Cayman Islands,82,30.8,Above,Far above
+Grise Fiord,Canada,11,-40.2,Below,Far below
+Guatemala City,Guatemala,66,14.8,Above,No
+Hagåtña,Guam,82,30.8,Above,Far above
+Halifax,Canada,27,-24.2,Below,Far below
+Happy Valley-Goose Bay,Canada,5,-46.2,Below,Far below
+Hartford,USA,52,0.8,Above,No
+Havana,Cuba,77,25.8,Above,Far above
+Hermosillo,Mexico,64,12.8,Above,No
+Honolulu,USA,75,23.8,Above,No
+Houston,USA,75,23.8,Above,No
+Indianapolis,USA,55,3.8,Above,No
+Jackson,USA,66,14.8,Above,No
+Juneau,USA,40,-11.2,Below,No
+Kingston,Jamaica,81,29.8,Above,Far above
+Kingstown,Saint Vincent and Grenadines,81,29.8,Above,Far above
+Kuujjuaq,Canada,21,-30.2,Below,Far below
+Las Vegas,USA,52,0.8,Above,No
+Los Angeles,USA,59,7.8,Above,No
+Louisville,USA,65,13.8,Above,No
+Madison,USA,54,2.8,Above,No
+Managua,Nicaragua,81,29.8,Above,Far above
+Mary's Harbour,Canada,19,-32.2,Below,Far below
+Mexicali,Mexico,58,6.8,Above,No
+Mexico City,Mexico,57,5.8,Above,No
+Miami,USA,79,27.8,Above,Far above
+Midland,USA,57,5.8,Above,No
+Milwaukee,USA,54,2.8,Above,No
+Minneapolis,USA,42,-9.2,Below,No
+Montgomery,USA,72,20.8,Above,No
+Montpelier,USA,41,-10.2,Below,No
+Montréal,Canada,36,-15.2,Below,No
+Nashville,USA,65,13.8,Above,No
+Nassau,Bahamas,79,27.8,Above,Far above
+New Orleans,USA,72,20.8,Above,No
+Newark,USA,54,2.8,Above,No
+Oklahoma City,USA,52,0.8,Above,No
+Orlando,USA,75,23.8,Above,No
+Ottawa,Canada,34,-17.2,Below,Far below
+Panama,Panama,81,29.8,Above,Far above
+Philadelphia,USA,53,1.8,Above,No
+Phoenix,USA,62,10.8,Above,No
+Pond Inlet,Canada,-13,-64.2,Below,Far below
+Port-au-Prince,Haiti,81,29.8,Above,Far above
+Providence,USA,48,-3.2,Below,No
+Québec,Canada,34,-17.2,Below,Far below
+Raleigh,USA,63,11.8,Above,No
+Rapid City,USA,40,-11.2,Below,No
+Regina,Canada,23,-28.2,Below,Far below
+Resolute Bay,Canada,-6,-57.2,Below,Far below
+Richmond,USA,60,8.8,Above,No
+Roseau,Dominica,75,23.8,Above,No
+Sacramento,USA,46,-5.2,Below,No
+Saint George's,Grenada,77,25.8,Above,Far above
+Saint John's (Antigua),Antigua and Barbuda,81,29.8,Above,Far above
+Saint Paul,USA,42,-9.2,Below,No
+Salem,USA,45,-6.2,Below,No
+Salt Lake City,USA,38,-13.2,Below,No
+San Diego,USA,63,11.8,Above,No
+San Francisco,USA,50,-1.2,Below,No
+San Jose (Costa Rica),Costa Rica,73,21.8,Above,No
+San Jose (US-CA),USA,49,-2.2,Below,No
+San Salvador,El Salvador,79,27.8,Above,Far above
+Santo Domingo,Dominican Republic,78,26.8,Above,Far above
+Seattle,USA,48,-3.2,Below,No
+Sioux Falls,USA,41,-10.2,Below,No
+St. John's (Newfoundland),Canada,32,-19.2,Below,Far below
+St. Louis,USA,55,3.8,Above,No
+Tegucigalpa,Honduras,68,16.8,Above,No
+Tijuana,Mexico,57,5.8,Above,No
+Topeka,USA,52,0.8,Above,No
+Toronto,Canada,50,-1.2,Below,No
+Unalaska,USA,37,-14.2,Below,No
+Vancouver,Canada,45,-6.2,Below,No
+Veracruz,Mexico,73,21.8,Above,No
+Wake Island,US Minor Outlying Islands,83,31.8,Above,Far above
+Washington DC,USA,56,4.8,Above,No
+Whitehorse,Canada,28,-23.2,Below,Far below
+Winnipeg,Canada,32,-19.2,Below,Far below
+Yellowknife,Canada,14,-37.2,Below,Far below
